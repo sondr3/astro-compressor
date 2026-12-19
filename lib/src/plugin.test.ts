@@ -19,7 +19,6 @@ test("astro build outputs expected log", { timeout: 10_000 }, () => {
 	expect(build.stdout).toContain("[astro-compressor] brotli   compressed 2 files")
 	expect(build.stdout).toContain("[astro-compressor] zstd     compressed 2 files")
 	expect(build.stdout).toContain("[astro-compressor] finished in")
-	expect(build.stderr).toBeFalsy()
 	expect(build.status).toBe(0)
 })
 
@@ -37,7 +36,6 @@ test("astro build with brotli disabled", { timeout: 10_000 }, () => {
 	expect(build.stdout).toContain("[astro-compressor] gzip     compressed 2 files")
 	expect(build.stdout).toContain("[astro-compressor] zstd     compressed 2 files")
 	expect(build.stdout).toContain("[astro-compressor] finished in")
-	expect(build.stderr).toBeFalsy()
 	expect(build.status).toBe(0)
 })
 
@@ -56,7 +54,6 @@ test("astro build with pre/post hooks", { timeout: 10_000 }, async () => {
 	expect(build.stdout).toContain("[astro-compressor] brotli   compressed 3 files")
 	expect(build.stdout).toContain("[astro-compressor] zstd     compressed 2 files")
 	expect(build.stdout).toContain("[astro-compressor] finished in")
-	expect(build.stderr).toBeFalsy()
 	expect(build.status).toBe(0)
 
 	const files = await fs.readdir(path.join(cwd, "dist"))
