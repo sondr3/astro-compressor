@@ -1,3 +1,22 @@
+## v2.0.2
+
+> 2026-12-19
+
+## Summary
+
+Bug fix to correct which Node releases are supported. Thanks to @stefanvermaas for reporting this.
+
+### Commits
+
+- [[`960e8fc`](https://github.com/sondr3/astro-compressor/commit/960e8fc)] Stop asserting empty stderr due to actions/setup-node changes in v7
+- [[`f365f4b`](https://github.com/sondr3/astro-compressor/commit/f365f4b)] Bump actions/setup-node from 7.1.0 to 7.2.0
+- [[`052a1b2`](https://github.com/sondr3/astro-compressor/commit/052a1b2)] Correctly version node due to subpath imports
+- [[`c89ffa9`](https://github.com/sondr3/astro-compressor/commit/c89ffa9)] Bump pnpm/action-setup from 6.1.0 to 6.1.1
+- [[`39e135e`](https://github.com/sondr3/astro-compressor/commit/39e135e)] Bump actions/setup-node from 7.0.0 to 7.1.0
+- [[`65847be`](https://github.com/sondr3/astro-compressor/commit/65847be)] Bump pnpm/action-setup from 6.0.9 to 6.1.0
+- [[`2714cfd`](https://github.com/sondr3/astro-compressor/commit/2714cfd)] Bump actions/checkout from 7.0.0 to 7.0.1
+- [[`e7905d2`](https://github.com/sondr3/astro-compressor/commit/e7905d2)] Bump actions/setup-node from 6.4.0 to 7.0.0
+
 ## v2.0.1
 
 > 2026-09-14
